@@ -1,17 +1,4 @@
-## 🖥️ My Portfolio
-
-[![Portfolio Preview](./assets/portfolio.gif)]([https://your-portfolio.vercel.app](https://portfolio-website-master-tan.vercel.app/))
-
-<p align="center">
-  <a href="https://your-portfolio.vercel.app">
-    🚀 <b>Open My Portfolio</b>
-  </a>
-</p>
-<p align="center">
-  <a href="https://your-portfolio.vercel.app">
-    🚀 <b>Open My Portfolio</b>
-  </a>
-</p>
+https://portfolio-website-master-tan.vercel.app/
 
 # Ashwani Rai Portfolio Website
 
