@@ -1,7 +1,12 @@
 ## 🖥️ My Portfolio
 
-[![Portfolio Preview](./assets/portfolio.gif)](https://ashwani-pc.vercel.app/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAcGRvZgJleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaf06vihrz_cyGfSI5av7XiN9gwaL0csLW6wlBWVzait4SLGH8LSgyd8lsioYg_aem_XsVPTf6BofQ9UxdPL1IccA)
+[![Portfolio Preview](./assets/portfolio.gif)]([https://your-portfolio.vercel.app](https://portfolio-website-master-tan.vercel.app/))
 
+<p align="center">
+  <a href="https://your-portfolio.vercel.app">
+    🚀 <b>Open My Portfolio</b>
+  </a>
+</p>
 <p align="center">
   <a href="https://your-portfolio.vercel.app">
     🚀 <b>Open My Portfolio</b>
